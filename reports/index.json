@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-11-29",
+      "top_repo": "chunkbuffer/gemma-3-local-ai-win64",
+      "top_stars": 793,
+      "total_stars": 4277,
+      "top_repo_desc": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+      "top_repo_lang": "Python"
+    },
+    {
       "date": "2026-11-28",
       "top_repo": "forguse/ref-to-pptx-skill",
       "top_stars": 254,
@@ -330,6 +338,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-11-29",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 502114,
+      "total_stars": 3961717,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-11-28",
       "top_repo": "public-apis/public-apis",
@@ -661,6 +677,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-11-29",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 566424,
+      "total_stars": 4227708,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-11-28",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 566237,
@@ -951,6 +975,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-11-29",
+        "top_repo": "Hut-hzf/ung220z-tool",
+        "top_stars": 6218,
+        "total_stars": 35483,
+        "top_repo_desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-11-28",
         "top_repo": "JuneYaooo/rea-video",
@@ -1269,6 +1302,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-11-29",
+        "top_repo": "patch-gg/pixelfx",
+        "top_stars": 9970,
+        "total_stars": 50050,
+        "top_repo_desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-11-28",
         "top_repo": "heydamir/unslop",
         "top_stars": 23161,
@@ -1585,6 +1627,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-11-29",
+        "top_repo": "deepseek-ai/dsh-superagent-prototype",
+        "top_stars": 24831,
+        "total_stars": 69258,
+        "top_repo_desc": "Towards a More Autonomous Agent System",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-11-28",
         "top_repo": "deepseek-ai/dsh-superagent-prototype",
@@ -1903,6 +1954,15 @@
     ],
     "rust": [
       {
+        "date": "2026-11-29",
+        "top_repo": "storytold/craft-anything",
+        "top_stars": 45785,
+        "total_stars": 130878,
+        "top_repo_desc": "Craft Anything: understand how any software works, and craft your own.",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-11-28",
         "top_repo": "storytold/craft-anything",
         "top_stars": 45262,
@@ -2219,6 +2279,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-11-29",
+        "top_repo": "Lee-xeo/Claude-Cage",
+        "top_stars": 9447,
+        "total_stars": 22363,
+        "top_repo_desc": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-11-28",
         "top_repo": "Lee-xeo/Claude-Cage",
@@ -2537,6 +2606,15 @@
     ],
     "java": [
       {
+        "date": "2026-11-29",
+        "top_repo": "lordnordic-debug/StradaOS",
+        "top_stars": 540,
+        "total_stars": 3027,
+        "top_repo_desc": "A new lease on life for your vehicle’s Android screen.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-11-28",
         "top_repo": "MarkBlah/smsofdeath",
         "top_stars": 583,
@@ -2853,6 +2931,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-11-29",
+        "top_repo": "zortos293/Lichii",
+        "top_stars": 10437,
+        "total_stars": 26865,
+        "top_repo_desc": "VERY experimental Nintendo Switch 2 emulator",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-11-28",
         "top_repo": "zortos293/Lichii",
