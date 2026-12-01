@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-11-30",
+      "top_repo": "Wangdev0/ebti",
+      "top_stars": 1033,
+      "total_stars": 6650,
+      "top_repo_desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "top_repo_lang": "TypeScript"
+    },
+    {
       "date": "2026-11-29",
       "top_repo": "chunkbuffer/gemma-3-local-ai-win64",
       "top_stars": 793,
@@ -338,6 +346,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-11-30",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 502345,
+      "total_stars": 3967281,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-11-29",
       "top_repo": "public-apis/public-apis",
@@ -677,6 +693,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-11-30",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 566677,
+      "total_stars": 4231321,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-11-29",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 566424,
@@ -975,6 +999,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-11-30",
+        "top_repo": "Hut-hzf/ung220z-tool",
+        "top_stars": 6442,
+        "total_stars": 36349,
+        "top_repo_desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-11-29",
         "top_repo": "Hut-hzf/ung220z-tool",
@@ -1302,6 +1335,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-11-30",
+        "top_repo": "ersinkoc/phonebox",
+        "top_stars": 9671,
+        "total_stars": 42390,
+        "top_repo_desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-11-29",
         "top_repo": "patch-gg/pixelfx",
         "top_stars": 9970,
@@ -1627,6 +1669,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-11-30",
+        "top_repo": "deepseek-ai/dsh-superagent-prototype",
+        "top_stars": 24956,
+        "total_stars": 71202,
+        "top_repo_desc": "Towards a More Autonomous Agent System",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-11-29",
         "top_repo": "deepseek-ai/dsh-superagent-prototype",
@@ -1954,6 +2005,15 @@
     ],
     "rust": [
       {
+        "date": "2026-11-30",
+        "top_repo": "storytold/craft-anything",
+        "top_stars": 46639,
+        "total_stars": 135507,
+        "top_repo_desc": "Craft Anything: understand how any software works, and craft your own.",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-11-29",
         "top_repo": "storytold/craft-anything",
         "top_stars": 45785,
@@ -2279,6 +2339,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-11-30",
+        "top_repo": "Lee-xeo/Claude-Cage",
+        "top_stars": 9794,
+        "total_stars": 23539,
+        "top_repo_desc": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-11-29",
         "top_repo": "Lee-xeo/Claude-Cage",
@@ -2606,6 +2675,15 @@
     ],
     "java": [
       {
+        "date": "2026-11-30",
+        "top_repo": "pixel-1396/oldschool-runescape-client",
+        "top_stars": 1053,
+        "total_stars": 3839,
+        "top_repo_desc": "Free open-source Old School RuneScape client for Windows with plugins, game enhancements, overlays and customization.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-11-29",
         "top_repo": "lordnordic-debug/StradaOS",
         "top_stars": 540,
@@ -2931,6 +3009,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-11-30",
+        "top_repo": "zortos293/Lichii",
+        "top_stars": 10503,
+        "total_stars": 29678,
+        "top_repo_desc": "VERY experimental Nintendo Switch 2 emulator",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-11-29",
         "top_repo": "zortos293/Lichii",
