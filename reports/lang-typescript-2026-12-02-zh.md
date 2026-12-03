@@ -1,0 +1,115 @@
+# 🌟 GitHub Typescript 语言新星榜 Top 10 — 2026-12-02
+
+> 生成时间：2026-12-03 21:16 UTC · 数据来源：[GitHub Search API](https://docs.github.com/en/rest/search)
+> 榜单口径：近 30 天新建的 Typescript 项目中 star ≥ 10 最多
+
+## 📊 今日快照
+
+| 指标 | 数值 |
+| --- | --- |
+| 统计日期 | 2026-12-02 |
+| 上榜仓库数 | 10 |
+| 合计 Star 数 | ⭐ 48,521 |
+| 最火仓库 | **KKKKhazix/agent-autoloop** (⭐ 7,077) |
+| 主导语言 | **TypeScript** |
+
+## 🏆 十强一览
+
+| 排名 | 仓库 | Star | Fork | 语言 | 点评 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | ⭐ 7,077 | 🍴 1,298 | TypeScript | 持续升温 📈 |
+| 2 | [pithings/unkernel](https://github.com/pithings/unkernel) | ⭐ 6,083 | 🍴 476 | TypeScript | 持续升温 📈 |
+| 3 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | ⭐ 5,993 | 🍴 539 | TypeScript | 持续升温 📈 |
+| 4 | [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | ⭐ 5,635 | 🍴 1,369 | TypeScript | 持续升温 📈 |
+| 5 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | ⭐ 5,202 | 🍴 788 | TypeScript | 持续升温 📈 |
+| 6 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | ⭐ 5,020 | 🍴 278 | TypeScript | 持续升温 📈 |
+| 7 | [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | ⭐ 4,152 | 🍴 393 | TypeScript | 持续升温 📈 |
+| 8 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | ⭐ 3,652 | 🍴 181 | TypeScript | 持续升温 📈 |
+| 9 | [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | ⭐ 3,520 | 🍴 567 | TypeScript | 持续升温 📈 |
+| 10 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | ⭐ 2,187 | 🍴 458 | TypeScript | 持续升温 📈 |
+
+## 🔍 仓库详情
+
+### 1. [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)
+
+- ⭐ Star 数：**7,077** | 🍴 Fork 数：**1,298** | 👀 关注数：**0** | 🐛 未关闭 issue：**2**
+- 🧠 主要语言：**TypeScript** | 归属：User | 创建：2026-11-03 | 最近推送：2026-12-03
+- 🏷️ 话题标签：ai-agents, automation, claude-code, cli, codex, event-driven
+
+> 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
+
+### 2. [pithings/unkernel](https://github.com/pithings/unkernel)
+
+- ⭐ Star 数：**6,083** | 🍴 Fork 数：**476** | 👀 关注数：**0** | 🐛 未关闭 issue：**96**
+- 🧠 主要语言：**TypeScript** | 归属：Organization | 创建：2026-11-12 | 最近推送：2026-12-03
+- 🏷️ 话题标签：-
+
+> A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
+
+### 3. [simplexai-labs/linger](https://github.com/simplexai-labs/linger)
+
+- ⭐ Star 数：**5,993** | 🍴 Fork 数：**539** | 👀 关注数：**0** | 🐛 未关闭 issue：**150**
+- 🧠 主要语言：**TypeScript** | 归属：Organization | 创建：2026-11-10 | 最近推送：2026-12-03
+- 🏷️ 话题标签：agent-teams, ai-agent, desktop-app, local-ai, local-llm, mcp
+
+> Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.
+
+### 4. [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo)
+
+- ⭐ Star 数：**5,635** | 🍴 Fork 数：**1,369** | 👀 关注数：**0** | 🐛 未关闭 issue：**1**
+- 🧠 主要语言：**TypeScript** | 归属：Organization | 创建：2026-11-12 | 最近推送：2026-11-24
+- 🏷️ 话题标签：-
+
+> Chat Demo
+
+### 5. [nexu-io/opengame](https://github.com/nexu-io/opengame)
+
+- ⭐ Star 数：**5,202** | 🍴 Fork 数：**788** | 👀 关注数：**0** | 🐛 未关闭 issue：**113**
+- 🧠 主要语言：**TypeScript** | 归属：Organization | 创建：2026-11-25 | 最近推送：2026-12-03
+- 🏷️ 话题标签：agent-skills, ai-agents, ai-game-generator, claude-code, codex, deepseek
+
+> The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
+
+### 6. [XinaTian/MROffice](https://github.com/XinaTian/MROffice)
+
+- ⭐ Star 数：**5,020** | 🍴 Fork 数：**278** | 👀 关注数：**0** | 🐛 未关闭 issue：**2**
+- 🧠 主要语言：**TypeScript** | 归属：User | 创建：2026-11-10 | 最近推送：2026-12-03
+- 🏷️ 话题标签：ai, ai-agent, claude-code, codex, copilot, cursor
+
+> MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.
+
+### 7. [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt)
+
+- ⭐ Star 数：**4,152** | 🍴 Fork 数：**393** | 👀 关注数：**0** | 🐛 未关闭 issue：**96**
+- 🧠 主要语言：**TypeScript** | 归属：Organization | 创建：2026-11-10 | 最近推送：2026-12-03
+- 🏷️ 话题标签：ai-meeting-assistant, ai-notetaker, electron, granola-alternative, linux, llama-cpp
+
+> Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
+
+### 8. [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)
+
+- ⭐ Star 数：**3,652** | 🍴 Fork 数：**181** | 👀 关注数：**0** | 🐛 未关闭 issue：**26**
+- 🧠 主要语言：**TypeScript** | 归属：User | 创建：2026-11-19 | 最近推送：2026-12-01
+- 🏷️ 话题标签：ai-agent, ai-coding, antigravity, antigravity-cli, antigravity-ide, antigravity-plugins
+
+> Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.
+
+### 9. [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)
+
+- ⭐ Star 数：**3,520** | 🍴 Fork 数：**567** | 👀 关注数：**0** | 🐛 未关闭 issue：**0**
+- 🧠 主要语言：**TypeScript** | 归属：User | 创建：2026-11-12 | 最近推送：2026-12-03
+- 🏷️ 话题标签：-
+
+> 白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送
+
+### 10. [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat)
+
+- ⭐ Star 数：**2,187** | 🍴 Fork 数：**458** | 👀 关注数：**0** | 🐛 未关闭 issue：**573**
+- 🧠 主要语言：**TypeScript** | 归属：Organization | 创建：2026-11-09 | 最近推送：2026-12-03
+- 🏷️ 话题标签：agentic-ai, ai-agents, browser-automation, chat, claude, claude-code
+
+> Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.
+
+---
+
+*本报告由 [github-trending-daily](https://github.com/liudonghua123/github-trending-daily) 自动生成。*

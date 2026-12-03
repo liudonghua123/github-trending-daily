@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-02",
+      "top_repo": "wrong-nebula/forma",
+      "top_stars": 4581,
+      "total_stars": 8906,
+      "top_repo_desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "top_repo_lang": "Rust"
+    },
+    {
       "date": "2026-12-01",
       "top_repo": "paipiange/uncensored-nsfw-ai-zh",
       "top_stars": 765,
@@ -354,6 +362,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-02",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 502810,
+      "total_stars": 3975601,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-12-01",
       "top_repo": "public-apis/public-apis",
@@ -709,6 +725,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-02",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 567252,
+      "total_stars": 4237491,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-01",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 567013,
@@ -1023,6 +1047,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-02",
+        "top_repo": "Hut-hzf/ung220z-tool",
+        "top_stars": 7108,
+        "total_stars": 37682,
+        "top_repo_desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-01",
         "top_repo": "Hut-hzf/ung220z-tool",
@@ -1368,6 +1401,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-02",
+        "top_repo": "ersinkoc/phonebox",
+        "top_stars": 11341,
+        "total_stars": 48265,
+        "top_repo_desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-01",
         "top_repo": "ersinkoc/phonebox",
         "top_stars": 10536,
@@ -1711,6 +1753,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-02",
+        "top_repo": "KKKKhazix/agent-autoloop",
+        "top_stars": 7077,
+        "total_stars": 48521,
+        "top_repo_desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-01",
         "top_repo": "KKKKhazix/agent-autoloop",
@@ -2056,6 +2107,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-02",
+        "top_repo": "libracoder/kiri",
+        "top_stars": 15809,
+        "total_stars": 75180,
+        "top_repo_desc": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-01",
         "top_repo": "libracoder/kiri",
         "top_stars": 15458,
@@ -2399,6 +2459,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-02",
+        "top_repo": "HolyArrs/HolyArrs",
+        "top_stars": 3215,
+        "total_stars": 16596,
+        "top_repo_desc": "One self-hosted app for your shows, movies and music.",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-01",
         "top_repo": "HolyArrs/HolyArrs",
@@ -2744,6 +2813,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-02",
+        "top_repo": "lordnordic-debug/StradaOS",
+        "top_stars": 617,
+        "total_stars": 3268,
+        "top_repo_desc": "A new lease on life for your vehicle’s Android screen.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-01",
         "top_repo": "lordnordic-debug/StradaOS",
         "top_stars": 603,
@@ -3087,6 +3165,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-02",
+        "top_repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+        "top_stars": 6158,
+        "total_stars": 20474,
+        "top_repo_desc": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-01",
         "top_repo": "imxieyi/Kernarium",
