@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-06",
+      "top_repo": "HKUDS/Game-Anything",
+      "top_stars": 861,
+      "total_stars": 2448,
+      "top_repo_desc": "Game-Anything: Play Games. Learn Anything",
+      "top_repo_lang": "JavaScript"
+    },
+    {
       "date": "2026-12-05",
       "top_repo": "gamingwithhomie/larp",
       "top_stars": 2413,
@@ -386,6 +394,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-06",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 503360,
+      "total_stars": 3968826,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-12-05",
       "top_repo": "public-apis/public-apis",
@@ -773,6 +789,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-06",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 567779,
+      "total_stars": 4245851,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-05",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 567629,
@@ -1119,6 +1143,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-06",
+        "top_repo": "Hut-hzf/ung220z-tool",
+        "top_stars": 7490,
+        "total_stars": 39032,
+        "top_repo_desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-05",
         "top_repo": "Hut-hzf/ung220z-tool",
@@ -1500,6 +1533,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-06",
+        "top_repo": "ersinkoc/phonebox",
+        "top_stars": 13168,
+        "total_stars": 54177,
+        "top_repo_desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-05",
         "top_repo": "ersinkoc/phonebox",
         "top_stars": 12506,
@@ -1879,6 +1921,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-06",
+        "top_repo": "pithings/unkernel",
+        "top_stars": 6655,
+        "total_stars": 48376,
+        "top_repo_desc": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-05",
         "top_repo": "pithings/unkernel",
@@ -2260,6 +2311,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-06",
+        "top_repo": "erkamyaman/rust-anything",
+        "top_stars": 14721,
+        "total_stars": 59016,
+        "top_repo_desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-05",
         "top_repo": "erkamyaman/rust-anything",
         "top_stars": 14423,
@@ -2639,6 +2699,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-06",
+        "top_repo": "HolyArrs/HolyArrs",
+        "top_stars": 3442,
+        "total_stars": 18807,
+        "top_repo_desc": "One self-hosted app for your shows, movies and music.",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-05",
         "top_repo": "HolyArrs/HolyArrs",
@@ -3020,6 +3089,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-06",
+        "top_repo": "Taku-OS/taku-os",
+        "top_stars": 727,
+        "total_stars": 3281,
+        "top_repo_desc": "Taku OS: An Android system built for agents.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-05",
         "top_repo": "Taku-OS/taku-os",
         "top_stars": 626,
@@ -3399,6 +3477,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-06",
+        "top_repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+        "top_stars": 6441,
+        "total_stars": 25371,
+        "top_repo_desc": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-05",
         "top_repo": "krisgfx9/Wireless-Device-Battery-Monitor",
