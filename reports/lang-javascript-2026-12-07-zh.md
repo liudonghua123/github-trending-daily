@@ -1,0 +1,115 @@
+# 🌟 GitHub Javascript 语言新星榜 Top 10 — 2026-12-07
+
+> 生成时间：2026-12-08 07:21 UTC · 数据来源：[GitHub Search API](https://docs.github.com/en/rest/search)
+> 榜单口径：近 30 天新建的 Javascript 项目中 star ≥ 10 最多
+
+## 📊 今日快照
+
+| 指标 | 数值 |
+| --- | --- |
+| 统计日期 | 2026-12-07 |
+| 上榜仓库数 | 10 |
+| 合计 Star 数 | ⭐ 54,476 |
+| 最火仓库 | **ersinkoc/phonebox** (⭐ 13,843) |
+| 主导语言 | **JavaScript** |
+
+## 🏆 十强一览
+
+| 排名 | 仓库 | Star | Fork | 语言 | 点评 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | ⭐ 13,843 | 🍴 1,378 | JavaScript | 现象级 🔥 |
+| 2 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | ⭐ 8,861 | 🍴 267 | JavaScript | 持续升温 📈 |
+| 3 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | ⭐ 5,361 | 🍴 471 | JavaScript | 持续升温 📈 |
+| 4 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | ⭐ 5,317 | 🍴 277 | JavaScript | 持续升温 📈 |
+| 5 | [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | ⭐ 4,981 | 🍴 230 | JavaScript | 持续升温 📈 |
+| 6 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | ⭐ 3,791 | 🍴 360 | JavaScript | 持续升温 📈 |
+| 7 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | ⭐ 3,358 | 🍴 295 | JavaScript | 持续升温 📈 |
+| 8 | [Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden) | ⭐ 3,239 | 🍴 475 | JavaScript | 持续升温 📈 |
+| 9 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | ⭐ 2,902 | 🍴 294 | JavaScript | 持续升温 📈 |
+| 10 | [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | ⭐ 2,823 | 🍴 676 | JavaScript | 持续升温 📈 |
+
+## 🔍 仓库详情
+
+### 1. [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+
+- ⭐ Star 数：**13,843** | 🍴 Fork 数：**1,378** | 👀 关注数：**0** | 🐛 未关闭 issue：**51**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-07 | 最近推送：2026-12-07
+- 🏷️ 话题标签：android, claude-code, codex, dashboard, desk-panel, dotnet
+
+> Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
+
+### 2. [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)
+
+- ⭐ Star 数：**8,861** | 🍴 Fork 数：**267** | 👀 关注数：**0** | 🐛 未关闭 issue：**397**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-21 | 最近推送：2026-12-08
+- 🏷️ 话题标签：-
+
+> Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+
+### 3. [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
+
+- ⭐ Star 数：**5,361** | 🍴 Fork 数：**471** | 👀 关注数：**0** | 🐛 未关闭 issue：**0**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-23 | 最近推送：2026-12-07
+- 🏷️ 话题标签：agent-skills, ai-agents, claude-code, codex, cursor, formal-verification
+
+> 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+
+### 4. [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)
+
+- ⭐ Star 数：**5,317** | 🍴 Fork 数：**277** | 👀 关注数：**0** | 🐛 未关闭 issue：**44**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-16 | 最近推送：2026-12-07
+- 🏷️ 话题标签：antigravity, antigravity-plugin, codex, telemetry, ui-enhancement
+
+> Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
+
+### 5. [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism)
+
+- ⭐ Star 数：**4,981** | 🍴 Fork 数：**230** | 👀 关注数：**0** | 🐛 未关闭 issue：**71**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-17 | 最近推送：2026-12-08
+- 🏷️ 话题标签：antigravity, desktop-customization, developer-tools, gplv3, optical-ui, spring-animation
+
+> Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)
+
+### 6. [xikhar/papercraft](https://github.com/xikhar/papercraft)
+
+- ⭐ Star 数：**3,791** | 🍴 Fork 数：**360** | 👀 关注数：**0** | 🐛 未关闭 issue：**8**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-21 | 最近推送：2026-11-28
+- 🏷️ 话题标签：-
+
+> Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style
+
+### 7. [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+
+- ⭐ Star 数：**3,358** | 🍴 Fork 数：**295** | 👀 关注数：**0** | 🐛 未关闭 issue：**38**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-09 | 最近推送：2026-12-07
+- 🏷️ 话题标签：accessibility, agent-skills, agent-skills-tools, agents, agentskills, ai-slop
+
+> Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+
+### 8. [Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden)
+
+- ⭐ Star 数：**3,239** | 🍴 Fork 数：**475** | 👀 关注数：**0** | 🐛 未关闭 issue：**17**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-12 | 最近推送：2026-11-14
+- 🏷️ 话题标签：-
+
+> A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file.
+
+### 9. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
+
+- ⭐ Star 数：**2,902** | 🍴 Fork 数：**294** | 👀 关注数：**0** | 🐛 未关闭 issue：**11**
+- 🧠 主要语言：**JavaScript** | 归属：Organization | 创建：2026-12-06 | 最近推送：2026-12-07
+- 🏷️ 话题标签：agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development
+
+> Game-Anything: Play Games. Learn Anything
+
+### 10. [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian)
+
+- ⭐ Star 数：**2,823** | 🍴 Fork 数：**676** | 👀 关注数：**0** | 🐛 未关闭 issue：**2**
+- 🧠 主要语言：**JavaScript** | 归属：User | 创建：2026-11-14 | 最近推送：2026-12-08
+- 🏷️ 话题标签：automation, chrome-extension, creator-tools, dashboard, feishu, social-media
+
+> 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏
+
+---
+
+*本报告由 [github-trending-daily](https://github.com/liudonghua123/github-trending-daily) 自动生成。*
