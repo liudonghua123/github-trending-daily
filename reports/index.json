@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-08",
+      "top_repo": "RitOnchain/awesome-claude-trading",
+      "top_stars": 1561,
+      "total_stars": 4273,
+      "top_repo_desc": "Curated list of awesome Claude trading resources.",
+      "top_repo_lang": "Python"
+    },
+    {
       "date": "2026-12-07",
       "top_repo": "sai2fast/zword",
       "top_stars": 614,
@@ -402,6 +410,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-08",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 503802,
+      "total_stars": 3992435,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-12-07",
       "top_repo": "public-apis/public-apis",
@@ -805,6 +821,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-08",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 568196,
+      "total_stars": 4225501,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-07",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 568019,
@@ -1167,6 +1191,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-08",
+        "top_repo": "microsoft/FreeHand",
+        "top_stars": 8587,
+        "total_stars": 45606,
+        "top_repo_desc": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-07",
         "top_repo": "Hut-hzf/ung220z-tool",
@@ -1566,6 +1599,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-08",
+        "top_repo": "4lwayz/portwatch-vi",
+        "top_stars": 8957,
+        "total_stars": 44572,
+        "top_repo_desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-07",
         "top_repo": "ersinkoc/phonebox",
         "top_stars": 13843,
@@ -1963,6 +2005,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-08",
+        "top_repo": "pithings/unkernel",
+        "top_stars": 6970,
+        "total_stars": 50624,
+        "top_repo_desc": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-07",
         "top_repo": "pithings/unkernel",
@@ -2362,6 +2413,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-08",
+        "top_repo": "erkamyaman/rust-anything",
+        "top_stars": 15399,
+        "total_stars": 65335,
+        "top_repo_desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-07",
         "top_repo": "erkamyaman/rust-anything",
         "top_stars": 15035,
@@ -2759,6 +2819,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-08",
+        "top_repo": "HolyArrs/HolyArrs",
+        "top_stars": 3528,
+        "total_stars": 17376,
+        "top_repo_desc": "One self-hosted app for your shows, movies and music.",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-07",
         "top_repo": "HolyArrs/HolyArrs",
@@ -3158,6 +3227,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-08",
+        "top_repo": "Taku-OS/taku-os",
+        "top_stars": 813,
+        "total_stars": 3466,
+        "top_repo_desc": "Taku OS: An Android system built for agents.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-07",
         "top_repo": "Taku-OS/taku-os",
         "top_stars": 756,
@@ -3555,6 +3633,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-08",
+        "top_repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+        "top_stars": 6751,
+        "total_stars": 27164,
+        "top_repo_desc": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-07",
         "top_repo": "krisgfx9/Wireless-Device-Battery-Monitor",
