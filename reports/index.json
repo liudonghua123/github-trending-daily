@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-09",
+      "top_repo": "tiann/iDroid",
+      "top_stars": 3054,
+      "total_stars": 8077,
+      "top_repo_desc": "Open an app. You're in iOS.",
+      "top_repo_lang": "C++"
+    },
+    {
       "date": "2026-12-08",
       "top_repo": "RitOnchain/awesome-claude-trading",
       "top_stars": 1561,
@@ -410,6 +418,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-09",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 504062,
+      "total_stars": 3996238,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-12-08",
       "top_repo": "public-apis/public-apis",
@@ -821,6 +837,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-09",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 568452,
+      "total_stars": 4228960,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-08",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 568196,
@@ -1191,6 +1215,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-09",
+        "top_repo": "microsoft/FreeHand",
+        "top_stars": 9511,
+        "total_stars": 49037,
+        "top_repo_desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-08",
         "top_repo": "microsoft/FreeHand",
@@ -1599,6 +1632,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-09",
+        "top_repo": "4lwayz/portwatch-vi",
+        "top_stars": 9070,
+        "total_stars": 47761,
+        "top_repo_desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-08",
         "top_repo": "4lwayz/portwatch-vi",
         "top_stars": 8957,
@@ -2005,6 +2047,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-09",
+        "top_repo": "pithings/unkernel",
+        "top_stars": 7097,
+        "total_stars": 51574,
+        "top_repo_desc": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-08",
         "top_repo": "pithings/unkernel",
@@ -2413,6 +2464,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-09",
+        "top_repo": "wrong-nebula/sculta",
+        "top_stars": 16527,
+        "total_stars": 65092,
+        "top_repo_desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-08",
         "top_repo": "erkamyaman/rust-anything",
         "top_stars": 15399,
@@ -2819,6 +2879,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-09",
+        "top_repo": "HolyArrs/HolyArrs",
+        "top_stars": 3564,
+        "total_stars": 18177,
+        "top_repo_desc": "One self-hosted app for your shows, movies and music.",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-08",
         "top_repo": "HolyArrs/HolyArrs",
@@ -3227,6 +3296,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-09",
+        "top_repo": "Taku-OS/taku-os",
+        "top_stars": 808,
+        "total_stars": 3643,
+        "top_repo_desc": "Taku OS: An Android system built for agents.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-08",
         "top_repo": "Taku-OS/taku-os",
         "top_stars": 813,
@@ -3633,6 +3711,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-09",
+        "top_repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+        "top_stars": 6911,
+        "total_stars": 30965,
+        "top_repo_desc": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-08",
         "top_repo": "krisgfx9/Wireless-Device-Battery-Monitor",
