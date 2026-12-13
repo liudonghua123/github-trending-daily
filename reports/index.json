@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-12",
+      "top_repo": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "top_stars": 1452,
+      "total_stars": 5259,
+      "top_repo_desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "top_repo_lang": "HTML"
+    },
+    {
       "date": "2026-12-11",
       "top_repo": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
       "top_stars": 1361,
@@ -434,6 +442,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-12",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 504573,
+      "total_stars": 4004649,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-12-11",
       "top_repo": "public-apis/public-apis",
@@ -869,6 +885,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-12",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 568983,
+      "total_stars": 4236618,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-11",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 568823,
@@ -1263,6 +1287,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-12",
+        "top_repo": "microsoft/FreeHand",
+        "top_stars": 11102,
+        "total_stars": 55469,
+        "top_repo_desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-11",
         "top_repo": "microsoft/FreeHand",
@@ -1698,6 +1731,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-12",
+        "top_repo": "4lwayz/portwatch-vi",
+        "top_stars": 9197,
+        "total_stars": 48323,
+        "top_repo_desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-11",
         "top_repo": "4lwayz/portwatch-vi",
         "top_stars": 9182,
@@ -2131,6 +2173,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-12",
+        "top_repo": "pithings/unkernel",
+        "top_stars": 7347,
+        "total_stars": 43596,
+        "top_repo_desc": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-11",
         "top_repo": "pithings/unkernel",
@@ -2566,6 +2617,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-12",
+        "top_repo": "wrong-nebula/sculta",
+        "top_stars": 21382,
+        "total_stars": 73160,
+        "top_repo_desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-11",
         "top_repo": "wrong-nebula/sculta",
         "top_stars": 18820,
@@ -2999,6 +3059,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-12",
+        "top_repo": "margbug01/MyDouyin",
+        "top_stars": 4191,
+        "total_stars": 15309,
+        "top_repo_desc": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-11",
         "top_repo": "margbug01/MyDouyin",
@@ -3434,6 +3503,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-12",
+        "top_repo": "Taku-OS/taku-os",
+        "top_stars": 1076,
+        "total_stars": 4006,
+        "top_repo_desc": "Taku OS: An Android system built for agents.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-11",
         "top_repo": "Taku-OS/taku-os",
         "top_stars": 1036,
@@ -3867,6 +3945,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-12",
+        "top_repo": "tiann/iDroid",
+        "top_stars": 10689,
+        "total_stars": 38144,
+        "top_repo_desc": "Open an app. You're in iOS.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-11",
         "top_repo": "tiann/iDroid",
