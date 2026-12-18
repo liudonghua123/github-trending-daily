@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-17",
+      "top_repo": "challmy/Sharkode",
+      "top_stars": 306,
+      "total_stars": 1642,
+      "top_repo_desc": "用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
+      "top_repo_lang": "Go"
+    },
+    {
       "date": "2026-12-16",
       "top_repo": "naklecha/caramel-2",
       "top_stars": 463,
@@ -474,6 +482,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-17",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 505310,
+      "total_stars": 4021492,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-12-16",
       "top_repo": "public-apis/public-apis",
@@ -949,6 +965,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-17",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 569774,
+      "total_stars": 4251472,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-16",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 569595,
@@ -1383,6 +1407,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-17",
+        "top_repo": "walidboulanouar/freefall",
+        "top_stars": 25952,
+        "total_stars": 82413,
+        "top_repo_desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-16",
         "top_repo": "walidboulanouar/freefall",
@@ -1863,6 +1896,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-17",
+        "top_repo": "4lwayz/portwatch-vi",
+        "top_stars": 9236,
+        "total_stars": 48988,
+        "top_repo_desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-16",
         "top_repo": "4lwayz/portwatch-vi",
         "top_stars": 9232,
@@ -2341,6 +2383,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-17",
+        "top_repo": "nexu-io/opengame",
+        "top_stars": 7124,
+        "total_stars": 33543,
+        "top_repo_desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-16",
         "top_repo": "nexu-io/opengame",
@@ -2821,6 +2872,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-17",
+        "top_repo": "wrong-nebula/sculta",
+        "top_stars": 31305,
+        "total_stars": 85679,
+        "top_repo_desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-16",
         "top_repo": "wrong-nebula/sculta",
         "top_stars": 30022,
@@ -3299,6 +3359,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-17",
+        "top_repo": "Nwflower/Reims-Go",
+        "top_stars": 4637,
+        "total_stars": 12140,
+        "top_repo_desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-16",
         "top_repo": "Nwflower/Reims-Go",
@@ -3779,6 +3848,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-17",
+        "top_repo": "Taku-OS/taku-os",
+        "top_stars": 1459,
+        "total_stars": 5052,
+        "top_repo_desc": "Taku OS: An Android system built for agents.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-16",
         "top_repo": "Taku-OS/taku-os",
         "top_stars": 1428,
@@ -4257,6 +4335,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-17",
+        "top_repo": "tiann/iDroid",
+        "top_stars": 15522,
+        "total_stars": 39482,
+        "top_repo_desc": "Open an app. You're in iOS.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-16",
         "top_repo": "tiann/iDroid",
