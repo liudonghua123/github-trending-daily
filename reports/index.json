@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-19",
+      "top_repo": "the-shop/mitnc",
+      "top_stars": 1622,
+      "total_stars": 3748,
+      "top_repo_desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "top_repo_lang": "Other"
+    },
+    {
       "date": "2026-12-18",
       "top_repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
       "top_stars": 958,
@@ -490,6 +498,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-19",
+      "top_repo": "public-apis/public-apis",
+      "top_stars": 505527,
+      "total_stars": 4028183,
+      "top_repo_desc": "A collective list of free APIs",
+      "top_repo_lang": "Python"
+    },
     {
       "date": "2026-12-18",
       "top_repo": "public-apis/public-apis",
@@ -981,6 +997,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-19",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 570058,
+      "total_stars": 4257344,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-18",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 569944,
@@ -1431,6 +1455,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-19",
+        "top_repo": "walidboulanouar/freefall",
+        "top_stars": 33788,
+        "total_stars": 83728,
+        "top_repo_desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-18",
         "top_repo": "walidboulanouar/freefall",
@@ -1929,6 +1962,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-19",
+        "top_repo": "4lwayz/portwatch-vi",
+        "top_stars": 9243,
+        "total_stars": 50460,
+        "top_repo_desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-18",
         "top_repo": "4lwayz/portwatch-vi",
         "top_stars": 9238,
@@ -2425,6 +2467,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-19",
+        "top_repo": "nexu-io/opengame",
+        "top_stars": 7270,
+        "total_stars": 39500,
+        "top_repo_desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-18",
         "top_repo": "nexu-io/opengame",
@@ -2923,6 +2974,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-19",
+        "top_repo": "wrong-nebula/sculta",
+        "top_stars": 33170,
+        "total_stars": 104178,
+        "top_repo_desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-18",
         "top_repo": "wrong-nebula/sculta",
         "top_stars": 32316,
@@ -3419,6 +3479,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-19",
+        "top_repo": "Nwflower/Reims-Go",
+        "top_stars": 4865,
+        "total_stars": 12824,
+        "top_repo_desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-18",
         "top_repo": "Nwflower/Reims-Go",
@@ -3917,6 +3986,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-19",
+        "top_repo": "EVWD1337/NinebotDebug",
+        "top_stars": 1161,
+        "total_stars": 4071,
+        "top_repo_desc": "面向九号电动仪表调试的 Android BLE 工具",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-18",
         "top_repo": "Taku-OS/taku-os",
         "top_stars": 1567,
@@ -4413,6 +4491,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-19",
+        "top_repo": "tiann/iDroid",
+        "top_stars": 17045,
+        "total_stars": 42100,
+        "top_repo_desc": "Open an app. You're in iOS.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-18",
         "top_repo": "tiann/iDroid",
