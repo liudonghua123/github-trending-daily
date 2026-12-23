@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-22",
+      "top_repo": "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+      "top_stars": 514,
+      "total_stars": 3910,
+      "top_repo_desc": "Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching work copies, field-level comparisons and selective review of inventory changes.",
+      "top_repo_lang": "Other"
+    },
+    {
       "date": "2026-12-21",
       "top_repo": "whstudio123/ChipCell",
       "top_stars": 650,
@@ -514,6 +522,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-22",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 570582,
+      "total_stars": 4266975,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
     {
       "date": "2026-12-21",
       "top_repo": "codecrafters-io/build-your-own-x",
@@ -1029,6 +1045,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-22",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 570582,
+      "total_stars": 4266975,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-21",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 570406,
@@ -1503,6 +1527,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-22",
+        "top_repo": "walidboulanouar/freefall",
+        "top_stars": 40268,
+        "total_stars": 93363,
+        "top_repo_desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-21",
         "top_repo": "walidboulanouar/freefall",
@@ -2028,6 +2061,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-22",
+        "top_repo": "DeadInternetStudios/100x-engineer-skill",
+        "top_stars": 9063,
+        "total_stars": 47939,
+        "top_repo_desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-21",
         "top_repo": "4lwayz/portwatch-vi",
         "top_stars": 9251,
@@ -2551,6 +2593,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-22",
+        "top_repo": "nexu-io/opengame",
+        "top_stars": 7477,
+        "total_stars": 30667,
+        "top_repo_desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-21",
         "top_repo": "nexu-io/opengame",
@@ -3076,6 +3127,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-22",
+        "top_repo": "wrong-nebula/sculta",
+        "top_stars": 36147,
+        "total_stars": 119049,
+        "top_repo_desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-21",
         "top_repo": "wrong-nebula/sculta",
         "top_stars": 35339,
@@ -3599,6 +3659,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-22",
+        "top_repo": "Nwflower/Reims-Go",
+        "top_stars": 5193,
+        "total_stars": 13571,
+        "top_repo_desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-21",
         "top_repo": "Nwflower/Reims-Go",
@@ -4124,6 +4193,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-22",
+        "top_repo": "EVWD1337/NinebotDebug",
+        "top_stars": 1230,
+        "total_stars": 5042,
+        "top_repo_desc": "面向九号电动仪表调试的 Android BLE 工具",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-21",
         "top_repo": "EVWD1337/NinebotDebug",
         "top_stars": 1214,
@@ -4647,6 +4725,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-22",
+        "top_repo": "tiann/iDroid",
+        "top_stars": 19011,
+        "total_stars": 46389,
+        "top_repo_desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-21",
         "top_repo": "tiann/iDroid",
