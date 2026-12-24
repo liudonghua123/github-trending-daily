@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-23",
+      "top_repo": "southforemancrack/Lossless-Scaling-Desktop",
+      "top_stars": 746,
+      "total_stars": 2952,
+      "top_repo_desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "top_repo_lang": "HTML"
+    },
+    {
       "date": "2026-12-22",
       "top_repo": "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
       "top_stars": 514,
@@ -522,6 +530,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-23",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 570794,
+      "total_stars": 4270167,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
     {
       "date": "2026-12-22",
       "top_repo": "codecrafters-io/build-your-own-x",
@@ -1045,6 +1061,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-23",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 570794,
+      "total_stars": 4270167,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-22",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 570582,
@@ -1527,6 +1551,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-23",
+        "top_repo": "walidboulanouar/freefall",
+        "top_stars": 41699,
+        "total_stars": 94489,
+        "top_repo_desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-22",
         "top_repo": "walidboulanouar/freefall",
@@ -2061,6 +2094,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-23",
+        "top_repo": "DeadInternetStudios/100x-engineer-skill",
+        "top_stars": 9347,
+        "total_stars": 48557,
+        "top_repo_desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-22",
         "top_repo": "DeadInternetStudios/100x-engineer-skill",
         "top_stars": 9063,
@@ -2593,6 +2635,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-23",
+        "top_repo": "nexu-io/opengame",
+        "top_stars": 7544,
+        "total_stars": 32127,
+        "top_repo_desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-22",
         "top_repo": "nexu-io/opengame",
@@ -3127,6 +3178,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-23",
+        "top_repo": "wrong-nebula/sculta",
+        "top_stars": 36899,
+        "total_stars": 120089,
+        "top_repo_desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-22",
         "top_repo": "wrong-nebula/sculta",
         "top_stars": 36147,
@@ -3659,6 +3719,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-23",
+        "top_repo": "Nwflower/Reims-Go",
+        "top_stars": 5309,
+        "total_stars": 15874,
+        "top_repo_desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-22",
         "top_repo": "Nwflower/Reims-Go",
@@ -4193,6 +4262,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-23",
+        "top_repo": "EVWD1337/NinebotDebug",
+        "top_stars": 1255,
+        "total_stars": 5248,
+        "top_repo_desc": "面向九号电动仪表调试的 Android BLE 工具",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-22",
         "top_repo": "EVWD1337/NinebotDebug",
         "top_stars": 1230,
@@ -4725,6 +4803,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-23",
+        "top_repo": "tiann/iDroid",
+        "top_stars": 19931,
+        "total_stars": 46737,
+        "top_repo_desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-22",
         "top_repo": "tiann/iDroid",
