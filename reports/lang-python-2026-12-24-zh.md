@@ -1,0 +1,115 @@
+# 🌟 GitHub Python 语言新星榜 Top 10 — 2026-12-24
+
+> 生成时间：2026-12-25 02:00 UTC · 数据来源：[GitHub Search API](https://docs.github.com/en/rest/search)
+> 榜单口径：近 30 天新建的 Python 项目中 star ≥ 10 最多
+
+## 📊 今日快照
+
+| 指标 | 数值 |
+| --- | --- |
+| 统计日期 | 2026-12-24 |
+| 上榜仓库数 | 10 |
+| 合计 Star 数 | ⭐ 98,218 |
+| 最火仓库 | **walidboulanouar/freefall** (⭐ 42,768) |
+| 主导语言 | **Python** |
+
+## 🏆 十强一览
+
+| 排名 | 仓库 | Star | Fork | 语言 | 点评 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | ⭐ 42,768 | 🍴 7,143 | Python | 现象级 🔥 |
+| 2 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | ⭐ 11,723 | 🍴 854 | Python | 现象级 🔥 |
+| 3 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ⭐ 8,609 | 🍴 964 | Python | 持续升温 📈 |
+| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⭐ 8,020 | 🍴 393 | Python | 持续升温 📈 |
+| 5 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | ⭐ 6,094 | 🍴 511 | Python | 持续升温 📈 |
+| 6 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | ⭐ 4,811 | 🍴 711 | Python | 持续升温 📈 |
+| 7 | [21ar/open-ui](https://github.com/21ar/open-ui) | ⭐ 4,259 | 🍴 433 | Python | 持续升温 📈 |
+| 8 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | ⭐ 4,173 | 🍴 903 | Python | 持续升温 📈 |
+| 9 | [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | ⭐ 3,903 | 🍴 624 | Python | 持续升温 📈 |
+| 10 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | ⭐ 3,858 | 🍴 349 | Python | 持续升温 📈 |
+
+## 🔍 仓库详情
+
+### 1. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+
+- ⭐ Star 数：**42,768** | 🍴 Fork 数：**7,143** | 👀 关注数：**0** | 🐛 未关闭 issue：**2,507**
+- 🧠 主要语言：**Python** | 归属：User | 创建：2026-12-15 | 最近推送：2026-12-25
+- 🏷️ 话题标签：ai-agent, claude, computer-use, desktop-agent, gemini, linux
+
+> The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+### 2. [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)
+
+- ⭐ Star 数：**11,723** | 🍴 Fork 数：**854** | 👀 关注数：**0** | 🐛 未关闭 issue：**7**
+- 🧠 主要语言：**Python** | 归属：User | 创建：2026-11-26 | 最近推送：2026-12-24
+- 🏷️ 话题标签：ccpa, cli, data-brokers, data-deletion, gdpr, lgpd
+
+> f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+
+### 3. [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+
+- ⭐ Star 数：**8,609** | 🍴 Fork 数：**964** | 👀 关注数：**0** | 🐛 未关闭 issue：**74**
+- 🧠 主要语言：**Python** | 归属：User | 创建：2026-12-10 | 最近推送：2026-12-21
+- 🏷️ 话题标签：abliterated, cli, gguf, llm, local-ai, local-llm
+
+> Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+
+### 4. [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
+
+- ⭐ Star 数：**8,020** | 🍴 Fork 数：**393** | 👀 关注数：**0** | 🐛 未关闭 issue：**39**
+- 🧠 主要语言：**Python** | 归属：Organization | 创建：2026-12-11 | 最近推送：2026-12-25
+- 🏷️ 话题标签：llama-cpp, local-ai, looped-transformer, mlx, music-generation, song-generation
+
+> ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+
+### 5. [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
+
+- ⭐ Star 数：**6,094** | 🍴 Fork 数：**511** | 👀 关注数：**0** | 🐛 未关闭 issue：**35**
+- 🧠 主要语言：**Python** | 归属：Organization | 创建：2026-11-25 | 最近推送：2026-12-16
+- 🏷️ 话题标签：-
+
+> Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
+
+### 6. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)
+
+- ⭐ Star 数：**4,811** | 🍴 Fork 数：**711** | 👀 关注数：**0** | 🐛 未关闭 issue：**29**
+- 🧠 主要语言：**Python** | 归属：User | 创建：2026-12-08 | 最近推送：2026-12-09
+- 🏷️ 话题标签：algorithmic-trading, claude
+
+> Curated list of awesome Claude trading resources.
+
+### 7. [21ar/open-ui](https://github.com/21ar/open-ui)
+
+- ⭐ Star 数：**4,259** | 🍴 Fork 数：**433** | 👀 关注数：**0** | 🐛 未关闭 issue：**3**
+- 🧠 主要语言：**Python** | 归属：User | 创建：2026-12-21 | 最近推送：2026-12-24
+- 🏷️ 话题标签：-
+
+> A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+
+### 8. [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)
+
+- ⭐ Star 数：**4,173** | 🍴 Fork 数：**903** | 👀 关注数：**0** | 🐛 未关闭 issue：**9**
+- 🧠 主要语言：**Python** | 归属：User | 创建：2026-12-09 | 最近推送：2026-12-10
+- 🏷️ 话题标签：algorithmic-trading, black-scholes, python, quant, quant-interview, quantitative-finance
+
+> The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+
+### 9. [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)
+
+- ⭐ Star 数：**3,903** | 🍴 Fork 数：**624** | 👀 关注数：**0** | 🐛 未关闭 issue：**96**
+- 🧠 主要语言：**Python** | 归属：User | 创建：2026-11-28 | 最近推送：2026-12-24
+- 🏷️ 话题标签：ai-agent, ai-assistant, android, computer-use, jarvis, llm
+
+> Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.
+
+### 10. [Bndrwe/bob](https://github.com/Bndrwe/bob)
+
+- ⭐ Star 数：**3,858** | 🍴 Fork 数：**349** | 👀 关注数：**0** | 🐛 未关闭 issue：**45**
+- 🧠 主要语言：**Python** | 归属：User | 创建：2026-12-18 | 最近推送：2026-12-24
+- 🏷️ 话题标签：3d, agents, ai-agents, cad, llm-tools, mcp
+
+> A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.
+
+---
+
+*本报告由 [github-trending-daily](https://github.com/liudonghua123/github-trending-daily) 自动生成。*
