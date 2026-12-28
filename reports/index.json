@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-27",
+      "top_repo": "AlbionDevTeam/albion-security-disclosure",
+      "top_stars": 340,
+      "total_stars": 2156,
+      "top_repo_desc": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
+      "top_repo_lang": "Other"
+    },
+    {
       "date": "2026-12-26",
       "top_repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
       "top_stars": 876,
@@ -554,6 +562,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-27",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 571548,
+      "total_stars": 4281512,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
     {
       "date": "2026-12-26",
       "top_repo": "codecrafters-io/build-your-own-x",
@@ -1109,6 +1125,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-27",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 571548,
+      "total_stars": 4281512,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-26",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 571270,
@@ -1623,6 +1647,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-27",
+        "top_repo": "walidboulanouar/freefall",
+        "top_stars": 45458,
+        "total_stars": 90089,
+        "top_repo_desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-26",
         "top_repo": "walidboulanouar/freefall",
@@ -2193,6 +2226,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-27",
+        "top_repo": "HKUDS/Game-Anything",
+        "top_stars": 9720,
+        "total_stars": 53666,
+        "top_repo_desc": "Game-Anything: Play Games. Learn Anything",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-26",
         "top_repo": "HKUDS/Game-Anything",
         "top_stars": 9555,
@@ -2761,6 +2803,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-27",
+        "top_repo": "future-agi/omega",
+        "top_stars": 6778,
+        "total_stars": 31702,
+        "top_repo_desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-26",
         "top_repo": "future-agi/omega",
@@ -3331,6 +3382,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-27",
+        "top_repo": "wrong-nebula/sculta",
+        "top_stars": 40441,
+        "total_stars": 120904,
+        "top_repo_desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-26",
         "top_repo": "wrong-nebula/sculta",
         "top_stars": 39561,
@@ -3899,6 +3959,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-27",
+        "top_repo": "yetone/alma",
+        "top_stars": 6970,
+        "total_stars": 24160,
+        "top_repo_desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-26",
         "top_repo": "yetone/alma",
@@ -4469,6 +4538,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-27",
+        "top_repo": "huizhi-ai/AI-IAM",
+        "top_stars": 1151,
+        "total_stars": 4868,
+        "top_repo_desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-26",
         "top_repo": "EVWD1337/NinebotDebug",
         "top_stars": 1304,
@@ -5037,6 +5115,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-27",
+        "top_repo": "tiann/iDroid",
+        "top_stars": 22101,
+        "total_stars": 52050,
+        "top_repo_desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-26",
         "top_repo": "tiann/iDroid",
