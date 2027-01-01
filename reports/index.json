@@ -1,6 +1,14 @@
 {
   "daily": [
     {
+      "date": "2026-12-31",
+      "top_repo": "destacalestari56/wan-motion-review",
+      "top_stars": 963,
+      "total_stars": 3859,
+      "top_repo_desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "top_repo_lang": "Other"
+    },
+    {
       "date": "2026-12-30",
       "top_repo": "DeadInternetStudios/wet-pixels",
       "top_stars": 2102,
@@ -586,6 +594,14 @@
     }
   ],
   "weekly": [
+    {
+      "date": "2026-12-31",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 572645,
+      "total_stars": 4298400,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
     {
       "date": "2026-12-30",
       "top_repo": "codecrafters-io/build-your-own-x",
@@ -1173,6 +1189,14 @@
   ],
   "monthly": [
     {
+      "date": "2026-12-31",
+      "top_repo": "codecrafters-io/build-your-own-x",
+      "top_stars": 572645,
+      "total_stars": 4298400,
+      "top_repo_desc": "Master programming by recreating your favorite technologies from scratch.",
+      "top_repo_lang": "Markdown"
+    },
+    {
       "date": "2026-12-30",
       "top_repo": "codecrafters-io/build-your-own-x",
       "top_stars": 572371,
@@ -1719,6 +1743,15 @@
   ],
   "languages": {
     "python": [
+      {
+        "date": "2026-12-31",
+        "top_repo": "walidboulanouar/freefall",
+        "top_stars": 48314,
+        "total_stars": 95874,
+        "top_repo_desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "top_repo_lang": "Python",
+        "language": "python"
+      },
       {
         "date": "2026-12-30",
         "top_repo": "walidboulanouar/freefall",
@@ -2325,6 +2358,15 @@
     ],
     "javascript": [
       {
+        "date": "2026-12-31",
+        "top_repo": "HKUDS/Game-Anything",
+        "top_stars": 10204,
+        "total_stars": 60346,
+        "top_repo_desc": "Game-Anything: Play Games. Learn Anything",
+        "top_repo_lang": "JavaScript",
+        "language": "javascript"
+      },
+      {
         "date": "2026-12-30",
         "top_repo": "HKUDS/Game-Anything",
         "top_stars": 10108,
@@ -2929,6 +2971,15 @@
       }
     ],
     "typescript": [
+      {
+        "date": "2026-12-31",
+        "top_repo": "future-agi/omega",
+        "top_stars": 8443,
+        "total_stars": 33099,
+        "top_repo_desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+        "top_repo_lang": "TypeScript",
+        "language": "typescript"
+      },
       {
         "date": "2026-12-30",
         "top_repo": "future-agi/omega",
@@ -3535,6 +3586,15 @@
     ],
     "rust": [
       {
+        "date": "2026-12-31",
+        "top_repo": "wrong-nebula/sculta",
+        "top_stars": 43128,
+        "total_stars": 125866,
+        "top_repo_desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "top_repo_lang": "Rust",
+        "language": "rust"
+      },
+      {
         "date": "2026-12-30",
         "top_repo": "wrong-nebula/sculta",
         "top_stars": 42567,
@@ -4139,6 +4199,15 @@
       }
     ],
     "go": [
+      {
+        "date": "2026-12-31",
+        "top_repo": "yetone/alma",
+        "top_stars": 8483,
+        "total_stars": 20137,
+        "top_repo_desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "top_repo_lang": "Go",
+        "language": "go"
+      },
       {
         "date": "2026-12-30",
         "top_repo": "yetone/alma",
@@ -4745,6 +4814,15 @@
     ],
     "java": [
       {
+        "date": "2026-12-31",
+        "top_repo": "HyunSeob/droidpod",
+        "top_stars": 1224,
+        "total_stars": 5102,
+        "top_repo_desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+        "top_repo_lang": "Java",
+        "language": "java"
+      },
+      {
         "date": "2026-12-30",
         "top_repo": "huizhi-ai/AI-IAM",
         "top_stars": 1204,
@@ -5349,6 +5427,15 @@
       }
     ],
     "c++": [
+      {
+        "date": "2026-12-31",
+        "top_repo": "tiann/iDroid",
+        "top_stars": 24911,
+        "total_stars": 55893,
+        "top_repo_desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+        "top_repo_lang": "C++",
+        "language": "c++"
+      },
       {
         "date": "2026-12-30",
         "top_repo": "tiann/iDroid",
